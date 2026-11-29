@@ -32,6 +32,6 @@ Source files: `manifest.yml`, `src/index.js`, `src/lib.js`. Atlassian says the t
 - Default to `asUser()`: yes, the only Jira call is `api.asUser().requestJira`. No `asApp`.
 - Least privilege scopes: one read scope plus app storage.
 - Secrets in `kvs.setSecret` only: yes; never returned to the page; never logged.
-- No child processes or arbitrary code: none. Runtime nodejs22.x. `forge lint`: no issues.
+- No child processes or arbitrary code: none. Runtime nodejs22.x. `forge lint`: no issues on 2026-11-15; not re-run since the 2026-11-29 package upgrade.
 - Egress: one declared host, foxplug.com, `inScopeEUD: true`. It is FoxPlug's own domain with valid TLS. The remote side (FoxPlug MCP endpoint) authenticates by the agent key; it is not a Forge remote, so Forge Invocation Tokens do not apply.
-- Dependencies: only @forge/* packages. `npm audit --omit=dev` (2026-11-15): moderate findings only, all through the Forge packages' own tooling (glob via @forge/manifest); none critical or high. The fix offered is a breaking @forge/react 12 upgrade, left for after approval.
+- Dependencies: only @forge/* packages. `npm audit` (2026-11-29, `marketplace-app/`): 0 findings, after upgrading the Forge packages and overriding prosemirror-view, glob and minimatch to fixed versions. Automated dependency scanning: the GitHub Actions workflow `dependency-audit` runs on every push to main, on pull requests and weekly, and fails on any high or critical finding; Dependabot proposes updates weekly. These changes are in the repository; they reach installed sites only after the next `forge deploy`.
