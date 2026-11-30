@@ -35,3 +35,7 @@ Source files: `manifest.yml`, `src/index.js`, `src/lib.js`. Atlassian says the t
 - No child processes or arbitrary code: none. Runtime nodejs22.x. `forge lint`: no issues on 2026-11-15; not re-run since the 2026-11-29 package upgrade.
 - Egress: one declared host, foxplug.com, `inScopeEUD: true`. It is FoxPlug's own domain with valid TLS. The remote side (FoxPlug MCP endpoint) authenticates by the agent key; it is not a Forge remote, so Forge Invocation Tokens do not apply.
 - Dependencies: only @forge/* packages. `npm audit` (2026-11-29, `marketplace-app/`): 0 findings, after upgrading the Forge packages and overriding prosemirror-view, glob and minimatch to fixed versions. Automated dependency scanning: the GitHub Actions workflow `dependency-audit` runs on every push to main, on pull requests and weekly, and fails on any high or critical finding; Dependabot proposes updates weekly. These changes are in the repository; they reach installed sites only after the next `forge deploy`.
+
+## Forge security questionnaire
+
+- 6b (egress hosts accept TLS 1.2 or newer only): **Yes**. Verified 2026-11-30: the one declared egress host, foxplug.com, refuses TLS 1.0 and 1.1 and accepts TLS 1.2 and 1.3 (openssl, with the old versions enabled on the testing side).
