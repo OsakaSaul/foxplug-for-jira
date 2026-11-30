@@ -9,10 +9,15 @@
     "mockups": "node scripts/render-mockups.cjs"
   },
   "dependencies": {
-    "@forge/api": "^6.0.0",
-    "@forge/bridge": "^5.0.0",
-    "@forge/kvs": "^2.1.2",
-    "@forge/react": "^11.0.0",
-    "@forge/resolver": "^1.6.0"
+    "@forge/api": "^8.5.1",
+    "@forge/bridge": "^7.4.0",
+    "@forge/kvs": "^2.1.3",
+    "@forge/react": "^12.6.0",
+    "@forge/resolver": "^2.0.2"
+  },
+  "overrides": {
+    "prosemirror-view": "^1.42.3",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.9"
   }
 }
