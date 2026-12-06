@@ -65,3 +65,7 @@ Deploy with the Forge CLI: `forge register`, `forge lint`, `forge deploy -e prod
 ## License
 
 MIT. See `LICENSE`.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
