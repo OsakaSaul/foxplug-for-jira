@@ -2,7 +2,7 @@
 
 Turn the tickets your team closed into what you tell your customers.
 
-FoxPlug for Jira adds one page to a Jira project, **Shipped this week (FoxPlug)**. It lists the issues the project closed in the last seven days, shows what the project's public FoxPlug changelog already says beside them, and has one button that sends the closed issues to [FoxPlug](https://foxplug.com) as a single work record. In FoxPlug the record waits as a draft that you read, edit and approve. Nothing is posted anywhere by this app, and FoxPlug never posts by itself.
+FoxPlug for Jira adds one page to a Jira project, **Shipped this week (FoxPlug)**. It lists the issues the project closed in the last seven days, shows what the project's public FoxPlug changelog already says beside them, and has one button that sends the closed issues to [FoxPlug](https://foxplug.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-for-jira) as a single work record. In FoxPlug the record waits as a draft that you read, edit and approve. Nothing is posted anywhere by this app, and FoxPlug never posts by itself.
 
 Built for the Atlassian Codegeist 2026 hackathon (category: Apps for Software Teams) on Forge, with a Jira project page (UI Kit) and one resolver.
 
@@ -11,7 +11,7 @@ Built for the Atlassian Codegeist 2026 hackathon (category: Apps for Software Te
 ## What it does
 
 - **Closed in Jira**: the issues closed in the last 7 days, newest first (key, title, type), read with the Jira API.
-- **Already in the FoxPlug changelog**: the last five entries of the project's public changelog at `https://foxplug.com/feed/<name>.json`, so the team sees what the outside world was already told.
+- **Already in the FoxPlug changelog**: the last five entries of the project's public changelog at `https://foxplug.com/feed/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-for-jira<name>.json`, so the team sees what the outside world was already told.
 - **Send to FoxPlug**: one work record with the issue keys and titles, nothing else.
 - **Check the key**: asks FoxPlug whether the saved key works. Nothing is sent and nothing is created.
 - Calm states everywhere: loading lines, an empty state for each column, plain sentences for every error (no codes), a hover help text on every control.
@@ -68,4 +68,4 @@ MIT. See `LICENSE`.
 
 ---
 
-Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-for-jira), [GetFoxChat](https://getfoxchat.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-for-jira) and [MentionFox](https://mentionfox.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-for-jira). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
