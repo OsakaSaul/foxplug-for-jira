@@ -5,6 +5,7 @@ modules:
   jira:projectPage:
     - key: foxplug-shipped-week
       title: Shipped this week (FoxPlug)
+      icon: resource:icons;foxplug-144.png # ECOHELP-185682: the in-product icon is the Marketplace listing logo (docs/marketplace/assets/icon-144.png), not the default
       resource: main
       render: native # UI Kit (not Custom UI): the resource is the component file
       resolver:
@@ -15,6 +16,8 @@ modules:
 resources:
   - key: main
     path: src/frontend/index.jsx
+  - key: icons
+    path: static/icons
 app:
   runtime:
     name: nodejs22.x
