@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+**TIME ZONE: Saul lives in Osaka (JST, UTC+9).** Every time you write for Saul or Claude (cc_reports, cc_tasks notes, task titles, commit-message notes, status lines) is in JST, e.g. '2026-12-18 09:00 JST'. When you delay or re-date something, say how many hours from now and the JST time it will run. Database columns and cron expressions stay in UTC; just convert when you write about them. (Saul 2026-12-18 JST, cc_tasks row 5739; same paragraph in every Fox repo.)
+
 ## PROMPTS HIT (Saul 2026-11-30, T3390; every Fox repo)
 If an approval (y/n) prompt appeared during a task, end your report with PROMPTS HIT: the exact tool and command or
 file for each, and whether it was answered. Claude uses this to avoid such steps in away tasks.
